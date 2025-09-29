@@ -1,0 +1,29 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Libros</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <ng-container *ngIf="libros$ | async as libros; else loading">
+    <ion-list *ngIf="libros.length; else empty">
+      <ion-item *ngFor="let libro of libros">
+        <ion-label>
+          <h2>{{ libro.titulo }}</h2>
+          <p>{{ libro.autor }}</p>
+          <p *ngIf="libro.descripcion">{{ libro.descripcion }}</p>
+        </ion-label>
+      </ion-item>
+    </ion-list>
+  </ng-container>
+
+  <ng-template #loading>
+    <ion-spinner class="page-spinner" name="crescent"></ion-spinner>
+  </ng-template>
+
+  <ng-template #empty>
+    <ion-text color="medium" class="empty-message">
+      <p>No hay libros registrados todavía.</p>
+    </ion-text>
+  </ng-template>
+</ion-content>

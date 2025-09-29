@@ -1,0 +1,30 @@
+<ion-header [translucent]="true">
+  <app-header-nav></app-header-nav>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-header collapse="condense">
+    <ion-toolbar color="light">
+      <ion-title size="large">Pacientes</ion-title>
+    </ion-toolbar>
+  </ion-header>
+  <ion-searchbar placeholder="Buscar paciente"></ion-searchbar>
+  <ion-list>
+    <ion-item button detail routerLink="/tabs/paciente/1">
+      <ion-avatar slot="start"><img alt="avatar" src="https://ionicframework.com/docs/img/demos/avatar.svg"></ion-avatar>
+      <ion-label>
+        <h3>María González</h3>
+        <p>Última visita: 12/08/2025</p>
+      </ion-label>
+      <ion-icon name="chevron-forward" slot="end"></ion-icon>
+    </ion-item>
+    <ion-item button detail routerLink="/tabs/paciente/2">
+      <ion-avatar slot="start"><img alt="avatar" src="https://ionicframework.com/docs/img/demos/avatar.svg"></ion-avatar>
+      <ion-label>
+        <h3>Carlos Pérez</h3>
+        <p>Última visita: 10/08/2025</p>
+      </ion-label>
+      <ion-icon name="chevron-forward" slot="end"></ion-icon>
+    </ion-item>
+  </ion-list>
+</ion-content>

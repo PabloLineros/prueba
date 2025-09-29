@@ -1,0 +1,34 @@
+<ion-content class="register">
+  <ion-card class="panel">
+    <ion-card-content>
+      <h2>Crea tu cuenta</h2>
+      <p class="subtitle">Registra un nuevo usuario para iniciar sesión más tarde</p>
+
+      <ion-list lines="none">
+        <ion-item>
+          <ion-label position="stacked">Email</ion-label>
+          <ion-input type="email" [(ngModel)]="email" placeholder="usuario@ejemplo.com"></ion-input>
+        </ion-item>
+        <ion-item>
+          <ion-label position="stacked">Contraseña</ion-label>
+          <ion-input type="password" [(ngModel)]="password" placeholder="••••••••"></ion-input>
+        </ion-item>
+      </ion-list>
+
+      <ion-note color="danger" *ngIf="errorMessage" class="error-message">{{ errorMessage }}</ion-note>
+
+      <ion-button expand="block" color="primary" [disabled]="loading" (click)="submit()">
+        <ng-container *ngIf="!loading; else loadingTpl">Registrarme</ng-container>
+      </ion-button>
+
+      <ng-template #loadingTpl>
+        <ion-spinner name="crescent"></ion-spinner>
+      </ng-template>
+
+      <p class="login-link">
+        ¿Ya tienes cuenta?
+        <a routerLink="/login">Inicia sesión</a>
+      </p>
+    </ion-card-content>
+  </ion-card>
+</ion-content>

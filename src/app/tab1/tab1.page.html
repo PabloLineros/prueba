@@ -1,0 +1,158 @@
+<ion-header [translucent]="true">
+  <app-header-nav></app-header-nav>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="dashboard">
+  <section class="page-heading">
+    <h1>Panel de Control</h1>
+    <p>Gestiona las fichas médicas de tus pacientes de forma centralizada</p>
+  </section>
+
+  <ion-grid class="stats">
+    <ion-row>
+      <ion-col size="12" size-md="6" size-lg="3">
+        <ion-card class="stat-card">
+          <ion-card-content>
+            <div class="icon-wrap primary">
+              <ion-icon name="people-outline"></ion-icon>
+            </div>
+            <div class="stat-text">
+              <span class="label">Total Pacientes</span>
+              <span class="value">1,247</span>
+            </div>
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+      <ion-col size="12" size-md="6" size-lg="3">
+        <ion-card class="stat-card">
+          <ion-card-content>
+            <div class="icon-wrap green">
+              <ion-icon name="document-text-outline"></ion-icon>
+            </div>
+            <div class="stat-text">
+              <span class="label">Fichas Activas</span>
+              <span class="value">892</span>
+            </div>
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+      <ion-col size="12" size-md="6" size-lg="3">
+        <ion-card class="stat-card">
+          <ion-card-content>
+            <div class="icon-wrap amber">
+              <ion-icon name="time-outline"></ion-icon>
+            </div>
+            <div class="stat-text">
+              <span class="label">Actualizaciones Hoy</span>
+              <span class="value">24</span>
+            </div>
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+      <ion-col size="12" size-md="6" size-lg="3">
+        <ion-card class="stat-card">
+          <ion-card-content>
+            <div class="icon-wrap blue">
+              <ion-icon name="business-outline"></ion-icon>
+            </div>
+            <div class="stat-text">
+              <span class="label">Hospitales Conectados</span>
+              <span class="value">12</span>
+            </div>
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+
+  <section class="tabs-bar">
+    <ion-segment value="pacientes">
+      <ion-segment-button value="pacientes">Pacientes</ion-segment-button>
+      <ion-segment-button value="actividad">Actividad Reciente</ion-segment-button>
+    </ion-segment>
+  </section>
+
+  <ion-card class="panel">
+    <ion-item lines="none">
+      <ion-label>
+        <h2>Fichas Médicas</h2>
+        <p>Lista de pacientes con acceso compartido entre hospitales</p>
+      </ion-label>
+      <ion-buttons slot="end">
+        <ion-button color="primary">
+          <ion-icon slot="start" name="add-outline"></ion-icon>
+          Nueva Ficha
+        </ion-button>
+      </ion-buttons>
+    </ion-item>
+
+    <div class="search-row">
+      <ion-searchbar placeholder="Buscar por nombre o RUT..."></ion-searchbar>
+      <ion-button fill="outline" color="medium">
+        <ion-icon name="funnel-outline" slot="start"></ion-icon>
+        Filtros
+      </ion-button>
+    </div>
+
+    <div class="record-card">
+      <div class="left">
+        <h3>María García López <ion-badge color="primary" mode="ios">Normal</ion-badge></h3>
+        <p>RUT: 12.345.678-9</p>
+        <p>Edad: 45 años</p>
+        <div class="tags">
+          <ion-chip color="primary" outline>Diabetes</ion-chip>
+          <ion-chip color="medium" outline>Hipertensión</ion-chip>
+        </div>
+      </div>
+      <div class="right">
+        <p>Última actualización: 2024-01-15</p>
+        <p>Actualizado por: Hospital Central</p>
+        <ion-button size="small" fill="solid" color="light" routerLink="/tabs/paciente/1">
+          <ion-icon slot="start" name="eye-outline"></ion-icon>
+          Ver Ficha
+        </ion-button>
+      </div>
+    </div>
+
+    <div class="record-card">
+      <div class="left">
+        <h3>Juan Carlos Pérez <ion-badge color="danger" mode="ios">Alta</ion-badge></h3>
+        <p>RUT: 98.765.432-1</p>
+        <p>Edad: 32 años</p>
+        <div class="tags">
+          <ion-chip color="medium" outline>Fractura</ion-chip>
+          <ion-chip color="medium" outline>Dolor crónico</ion-chip>
+        </div>
+      </div>
+      <div class="right">
+        <p>Última actualización: 2024-01-14</p>
+        <p>Actualizado por: Clínica Santa María</p>
+        <ion-button size="small" fill="solid" color="light" routerLink="/tabs/paciente/2">
+          <ion-icon slot="start" name="eye-outline"></ion-icon>
+          Ver Ficha
+        </ion-button>
+      </div>
+    </div>
+
+    <div class="record-card">
+      <div class="left">
+        <h3>Ana Sofía Rodriguez <ion-badge color="success" mode="ios">Baja</ion-badge></h3>
+        <p>RUT: 11.222.333-4</p>
+        <p>Edad: 28 años</p>
+        <div class="tags">
+          <ion-chip color="medium" outline>Embarazo</ion-chip>
+          <ion-chip color="medium" outline>Control prenatal</ion-chip>
+        </div>
+      </div>
+      <div class="right">
+        <p>Última actualización: 2024-01-13</p>
+        <p>Actualizado por: Hospital Universitario</p>
+        <ion-button size="small" fill="solid" color="light">
+          <ion-icon slot="start" name="eye-outline"></ion-icon>
+          Ver Ficha
+        </ion-button>
+      </div>
+    </div>
+  </ion-card>
+
+</ion-content>

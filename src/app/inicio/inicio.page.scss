@@ -1,0 +1,70 @@
+/* Cabecera */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: 10px; /* mueve todo el bloque a la izquierda */
+}
+
+.logo {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #1f6feb, #4a86ff);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 8px 18px rgba(31, 111, 235, 0.28);
+}
+
+.logo ion-icon { 
+  font-size: 18px; 
+}
+
+.brand-text .title { 
+  font-weight: 800; 
+  line-height: 1; 
+  font-size: 22px; 
+  color: #0b2b4a; 
+}
+
+.brand-text .subtitle { 
+  font-size: 13px; 
+  color: #6b89a8; 
+  margin-top: 4px; 
+  font-weight: 500; 
+}
+
+/* Dashboard cards */
+.dashboard-card {
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+  }
+
+  .card-image {
+    height: 300px;
+    object-fit: cover;
+  }
+
+  ion-card-title {
+    text-align: center;
+    font-weight: bold;
+  }
+}
+
+/* Títulos de la página (si los usas en otras secciones) */
+.title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  font-size: 16px;
+  margin-bottom: 16px;
+  color: #666;
+}

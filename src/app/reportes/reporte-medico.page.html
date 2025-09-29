@@ -1,0 +1,92 @@
+<ion-header [translucent]="true">
+  <app-header-nav></app-header-nav>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="reports">
+  <section class="page-heading">
+    <h1>Reportes Médicos</h1>
+    <p>Análisis médico, procedimientos y estadísticas clínicas</p>
+  </section>
+
+  <ion-grid class="stats">
+    <ion-row>
+      <ion-col size="12" size-md="6" size-lg="3">
+        <ion-card class="stat">
+          <ion-card-content>
+            <div class="label">Consultas del Mes</div>
+            <div class="value">570</div>
+            <div class="sub">+9.5% vs mes pasado</div>
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+      <ion-col size="12" size-md="6" size-lg="3">
+        <ion-card class="stat">
+          <ion-card-content>
+            <div class="label">Exámenes Realizados</div>
+            <div class="value">340</div>
+            <div class="sub">+15.2% vs mes anterior</div>
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+      <ion-col size="12" size-md="6" size-lg="3">
+        <ion-card class="stat">
+          <ion-card-content>
+            <div class="label">Cirugías</div>
+            <div class="value">38</div>
+            <div class="sub">-10.5% vs mes anterior</div>
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+      <ion-col size="12" size-md="6" size-lg="3">
+        <ion-card class="stat">
+          <ion-card-content>
+            <div class="label">Medicamentos Prescritos</div>
+            <div class="value">720</div>
+            <div class="sub">+6.9% vs mes pasado</div>
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+
+  <ion-grid class="charts">
+    <ion-row>
+      <ion-col size="12" size-lg="8">
+        <ion-card class="panel">
+          <ion-item lines="none"><ion-label><h2>Evolución de Procedimientos Médicos</h2></ion-label></ion-item>
+          <ion-card-content>
+            <div class="chart-placeholder area"></div>
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+      <ion-col size="12" size-lg="4">
+        <ion-card class="panel">
+          <ion-item lines="none"><ion-label><h2>Distribución por Especialidad Médica</h2></ion-label></ion-item>
+          <ion-card-content>
+            <div class="chart-placeholder pie"></div>
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+    </ion-row>
+    <ion-row>
+      <ion-col size="12" size-lg="6">
+        <ion-card class="panel">
+          <ion-item lines="none"><ion-label><h2>Casos por Nivel de Urgencia</h2></ion-label></ion-item>
+          <ion-card-content>
+            <div class="chart-placeholder bars"></div>
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+      <ion-col size="12" size-lg="6">
+        <ion-card class="panel">
+          <ion-item lines="none"><ion-label><h2>Medicamentos Más Prescritos</h2></ion-label></ion-item>
+          <ion-card-content>
+            <div class="chart-placeholder heat"></div>
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+
+</ion-content>
+

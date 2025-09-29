@@ -1,0 +1,93 @@
+<ion-header [translucent]="true">
+  <app-header-nav></app-header-nav>
+  
+</ion-header>
+
+<ion-content [fullscreen]="true" class="reports">
+  <section class="page-heading">
+    <h1>Reportes de Pacientes</h1>
+    <p>Estadísticas y métricas detalladas de pacientes</p>
+  </section>
+
+  <ion-grid class="stats">
+    <ion-row>
+      <ion-col size="12" size-md="6" size-lg="3">
+        <ion-card class="stat">
+          <ion-card-content>
+            <div class="label">Total Pacientes</div>
+            <div class="value">615</div>
+            <div class="sub">+5.8% desde el mes pasado</div>
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+      <ion-col size="12" size-md="6" size-lg="3">
+        <ion-card class="stat">
+          <ion-card-content>
+            <div class="label">Pacientes Activos</div>
+            <div class="value">587</div>
+            <div class="sub">95.4% del total</div>
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+      <ion-col size="12" size-md="6" size-lg="3">
+        <ion-card class="stat">
+          <ion-card-content>
+            <div class="label">Nuevos Este Mes</div>
+            <div class="value">59</div>
+            <div class="sub">+12% vs mes anterior</div>
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+      <ion-col size="12" size-md="6" size-lg="3">
+        <ion-card class="stat">
+          <ion-card-content>
+            <div class="label">Consultas del Mes</div>
+            <div class="value">570</div>
+            <div class="sub">+8.2% desde el mes pasado</div>
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+
+  <ion-grid class="charts">
+    <ion-row>
+      <ion-col size="12" size-lg="8">
+        <ion-card class="panel">
+          <ion-item lines="none"><ion-label><h2>Evolución de Pacientes</h2></ion-label></ion-item>
+          <ion-card-content>
+            <div class="chart-placeholder line"></div>
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+      <ion-col size="12" size-lg="4">
+        <ion-card class="panel">
+          <ion-item lines="none"><ion-label><h2>Distribución por Género</h2></ion-label></ion-item>
+          <ion-card-content>
+            <div class="chart-placeholder pie"></div>
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+    </ion-row>
+    <ion-row>
+      <ion-col size="12" size-lg="6">
+        <ion-card class="panel">
+          <ion-item lines="none"><ion-label><h2>Consultas por Mes</h2></ion-label></ion-item>
+          <ion-card-content>
+            <div class="chart-placeholder bars"></div>
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+      <ion-col size="12" size-lg="6">
+        <ion-card class="panel">
+          <ion-item lines="none"><ion-label><h2>Distribución por Grupos de Edad</h2></ion-label></ion-item>
+          <ion-card-content>
+            <div class="chart-placeholder heat"></div>
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+
+</ion-content>
+

@@ -1,0 +1,72 @@
+.about-page {
+  --background: #f4f9ff;
+  padding: 16px;
+
+  .back-button {
+    margin-bottom: 16px;
+  }
+
+  .page-title {
+    text-align: center;
+    margin-bottom: 24px;
+    color: #0b2149;
+  }
+
+  ion-card {
+    margin-bottom: 16px;
+    padding: 12px;
+  }
+
+  .card-horizontal {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+
+  .card-horizontal.reverse {
+    flex-direction: row-reverse;
+  }
+
+  ion-img {
+    width: 400px;       /* mucho más horizontal */
+    height: 300px;      /* un poco más vertical */
+    object-fit: cover;  /* se corta si no entra completamente */
+    border-radius: 12px;
+    flex-shrink: 0;     /* no se achica */
+  }
+
+  .descripcion {
+    flex: 1;
+    min-width: 200px;
+  }
+
+  .descripcion h3 {
+    margin: 0 0 6px;
+    font-size: 20px;
+    color: #0b2149;
+  }
+
+  .descripcion p {
+    margin: 0;
+    color: #4f6b90;
+    font-size: 16px;
+  }
+
+  @media (max-width: 600px) {
+    .card-horizontal {
+      flex-direction: column !important;
+      align-items: center;
+    }
+
+    ion-img {
+      width: 100%;
+      height: auto;
+    }
+
+    .descripcion {
+      text-align: center;
+      margin-top: 12px;
+    }
+  }
+}

@@ -1,0 +1,136 @@
+<ion-toolbar class="topbar">
+<<<<<<< HEAD
+  <!-- Logo y Home -->
+  <ion-buttons slot="start">
+    <ion-back-button *ngIf="showBack" [defaultHref]="backHref"></ion-back-button>
+    <div class="brand" (click)="goHome()">
+=======
+  <ion-buttons slot="start">
+    <ion-back-button *ngIf="showBack" [defaultHref]="backHref"></ion-back-button>
+    <div class="brand" *ngIf="!showBack">
+>>>>>>> 31fa2bca9ff3912125822cec14136e2a529aed70
+      <div class="logo"><ion-icon name="pulse-outline"></ion-icon></div>
+      <div class="brand-text">
+        <div class="title">MediConnect</div>
+        <div class="subtitle">Sistema de Fichas Médicas</div>
+      </div>
+    </div>
+  </ion-buttons>
+
+<<<<<<< HEAD
+  <!-- Navegación principal -->
+  <ion-buttons class="nav-center">
+    <ion-button class="nav-btn" fill="solid" routerLink="/tab1">
+      <ion-icon name="home-outline"></ion-icon><span>Panel de Control</span>
+    </ion-button>
+
+    <ion-button class="nav-btn" fill="solid" routerLink="/tab2">
+      <ion-icon name="people-outline"></ion-icon><span>Pacientes</span>
+    </ion-button>
+
+    <ion-button class="nav-btn" fill="solid" routerLink="/citas">
+      <ion-icon name="calendar-outline"></ion-icon><span>Citas</span>
+    </ion-button>
+
+    <!-- Reportes con popover -->
+    <ion-button class="nav-btn" id="reports-btn" fill="solid">
+      <ion-icon name="document-text-outline"></ion-icon><span>Reportes</span>
+=======
+  <ion-buttons class="nav-center">
+    <ion-button class="nav-btn" fill="solid" routerLink="/tabs/inicio" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+      <ion-icon name="home-outline"></ion-icon><span>Inicio</span>
+    </ion-button>
+    <ion-button class="nav-btn" fill="solid" routerLink="/tabs/pacientes" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+      <ion-icon name="people-outline"></ion-icon><span>Pacientes</span>
+    </ion-button>
+    <ion-button class="nav-btn" fill="solid" routerLink="/tabs/citas" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+      <ion-icon name="calendar-outline"></ion-icon><span>Citas</span>
+      <ion-icon class="caret" name="chevron-down-outline"></ion-icon>
+    </ion-button>
+    <ion-button class="nav-btn" id="reports-btn" fill="solid">
+      <ion-icon name="document-text-outline"></ion-icon><span>Reportes</span>
+      <ion-icon class="caret" name="chevron-down-outline"></ion-icon>
+>>>>>>> 31fa2bca9ff3912125822cec14136e2a529aed70
+    </ion-button>
+    <ion-popover trigger="reports-btn" triggerAction="click" side="bottom" alignment="center" class="reports-pop">
+      <ng-template>
+        <ion-list lines="none">
+<<<<<<< HEAD
+          <ion-item button detail="false" routerLink="/reporte-pacientes">
+            <ion-icon slot="start" name="people-outline"></ion-icon>
+            <ion-label>Reporte de Pacientes</ion-label>
+          </ion-item>
+          <ion-item button detail="false" routerLink="/reporte-medico">
+=======
+          <ion-item button detail="false" routerLink="/tabs/reporte-pacientes">
+            <ion-icon slot="start" name="people-outline"></ion-icon>
+            <ion-label>Reporte de Pacientes</ion-label>
+          </ion-item>
+          <ion-item button detail="false" routerLink="/tabs/reporte-medico">
+>>>>>>> 31fa2bca9ff3912125822cec14136e2a529aed70
+            <ion-icon slot="start" name="medkit-outline"></ion-icon>
+            <ion-label>Reporte Médico</ion-label>
+          </ion-item>
+        </ion-list>
+      </ng-template>
+    </ion-popover>
+<<<<<<< HEAD
+
+    <ion-button class="nav-btn" fill="solid" routerLink="/tab3">
+      <ion-icon name="person-circle-outline"></ion-icon><span>Perfil</span>
+    </ion-button>
+  </ion-buttons>
+
+  <!-- Botones de usuario y acciones -->
+  <ion-buttons slot="end" *ngIf="!hideUser" class="right">
+    <!-- Notificaciones -->
+    <ion-button class="icon-btn" fill="clear" (click)="goToNotificaciones()">
+      <ion-icon name="notifications-outline"></ion-icon>
+      <span class="badge">3</span>
+    </ion-button>
+
+    <!-- Usuario -->
+    <div class="user">
+      <ion-icon name="person-circle-outline" size="large"></ion-icon>
+=======
+    <ion-button class="nav-btn" fill="solid" routerLink="/tabs/perfil" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+      <ion-icon name="person-circle"></ion-icon><span>Perfil</span>
+    </ion-button>
+  </ion-buttons>
+
+  <ion-buttons slot="end" *ngIf="!hideUser" class="right">
+    <ion-button class="icon-btn" fill="clear">
+      <ion-icon name="notifications-outline"></ion-icon>
+      <span class="badge">3</span>
+    </ion-button>
+    <div class="user">
+      <ion-icon name="person-circle"></ion-icon>
+>>>>>>> 31fa2bca9ff3912125822cec14136e2a529aed70
+      <div class="meta">
+        <div class="name">{{ userLabel }}</div>
+        <div class="org">Hospital Regional</div>
+      </div>
+    </div>
+<<<<<<< HEAD
+
+    <!-- Ajustes -->
+    <ion-button class="icon-btn" fill="clear" routerLink="/ajustes">
+      <ion-icon name="settings-outline"></ion-icon>
+    </ion-button>
+
+    <!-- Logout -->
+=======
+    <ion-button class="icon-btn" fill="clear">
+      <ion-icon name="settings-outline"></ion-icon>
+    </ion-button>
+>>>>>>> 31fa2bca9ff3912125822cec14136e2a529aed70
+    <ion-button class="logout-btn" fill="solid" routerLink="/login">
+      <ion-icon name="log-out-outline"></ion-icon>
+      Salir
+    </ion-button>
+  </ion-buttons>
+</ion-toolbar>
+<<<<<<< HEAD
+
+=======
+>>>>>>> 31fa2bca9ff3912125822cec14136e2a529aed70

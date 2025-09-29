@@ -1,0 +1,58 @@
+<ion-header>
+  <ion-toolbar class="topbar">
+    <div class="brand">
+      <div class="logo"><ion-icon name="settings-outline"></ion-icon></div>
+      <div class="brand-text">
+        <div class="title">Ajustes</div>
+        <div class="subtitle">Personaliza tu experiencia</div>
+      </div>
+    </div>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding ajustes-content">
+
+  <ion-card class="dashboard-card">
+    <ion-card-header>
+      <ion-card-title>Tema</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <ion-item>
+        <ion-label>Modo Oscuro</ion-label>
+        <ion-toggle [(ngModel)]="darkMode" (ionChange)="toggleDarkMode()"></ion-toggle>
+      </ion-item>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-card class="dashboard-card">
+    <ion-card-header>
+      <ion-card-title>Notificaciones</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <ion-item>
+        <ion-label>Activar Notificaciones</ion-label>
+        <ion-toggle [(ngModel)]="notificationsEnabled" (ionChange)="toggleNotifications()"></ion-toggle>
+      </ion-item>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-card class="dashboard-card">
+    <ion-card-header>
+      <ion-card-title>Idioma</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <ion-item>
+        <ion-label>Seleccionar idioma</ion-label>
+        <ion-select [(ngModel)]="language" (ionChange)="changeLanguage()">
+          <ion-select-option value="es">Español</ion-select-option>
+          <ion-select-option value="en">Inglés</ion-select-option>
+        </ion-select>
+      </ion-item>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-button expand="full" color="primary" (click)="goHome()">
+    Volver al Inicio
+  </ion-button>
+
+</ion-content>

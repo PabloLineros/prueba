@@ -1,0 +1,18 @@
+<ion-content class="about-page">
+  <!-- Botón de regreso -->
+  <ion-button color="primary" expand="block" routerLink="/login" class="back-button">
+    Volver al Login
+  </ion-button>
+
+  <h1 class="page-title">Galería de Pacientes Felices</h1>
+
+  <ion-card *ngFor="let paciente of pacientes; let i = index">
+    <div class="card-horizontal" [ngClass]="{'reverse': i % 2 !== 0}">
+      <ion-img [src]="paciente.img"></ion-img>
+      <div class="descripcion">
+        <h3>{{ paciente.nombre }}</h3>
+        <p>{{ paciente.descripcion }}</p>
+      </div>
+    </div>
+  </ion-card>
+</ion-content>

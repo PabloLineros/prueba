@@ -1,0 +1,37 @@
+%% Sistema de fichas médicas - Diagrama general
+flowchart TD
+    subgraph Frontend [Aplicación Ionic Angular]
+        direction TB
+        Login[LoginPage\n- Formulario email/contraseña\n- Llama AuthService.signIn]
+        Register[RegisterPage\n- Formulario alta de usuario\n- Llama AuthService.register]
+        Tabs[TabsPage & rutas internas\n- Inicio, Reportes, Pacientes, Libros]
+        Libros[LibrosPage\n- Lista observable de ItemsService]
+    end
+
+    subgraph Servicios [Servicios Angular]
+        direction TB
+        AuthService[AuthService\n- signIn(email, pass)\n- register(email, pass)\n- Lee/crea en colección `usuarios`]
+        ItemsService[ItemsService\n- collectionData(libros)\n- upsertLibro()]
+    end
+
+    subgraph Firebase [Firebase / Google Cloud]
+        direction TB
+        FirebaseApp[Firebase App\ninitializeApp(environment.firebase)]
+        Firestore[(Cloud Firestore\nColecciones:
+- usuarios (correo, contraseña, idTipoUsuario)
+- libros (titulo, autor, descripcion))]
+    end
+
+    Environment[environment.ts\nCredenciales Firebase]
+
+    Login --> AuthService
+    Register --> AuthService
+    Tabs --> ItemsService
+    Libros --> ItemsService
+
+    AuthService --> Firestore
+    ItemsService --> Firestore
+
+    Environment --> FirebaseApp
+    FirebaseApp --> Firestore
+    FirebaseApp -.provides.-> Servicios

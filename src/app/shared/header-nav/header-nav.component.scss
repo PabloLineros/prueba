@@ -1,0 +1,150 @@
+/* Minimal, limpio y azul */
+.topbar {
+  --background: #ffffff;
+  --color: #0b2b4a; /* azul marino para todo el header */
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid #e9eff7;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #1f6feb, #4a86ff);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 8px 18px rgba(31, 111, 235, 0.28);
+}
+.logo ion-icon { font-size: 18px; }
+
+.brand-text .title { font-weight: 800; line-height: 1; font-size: 22px; color: #0b2b4a; }
+.brand-text .subtitle { font-size: 13px; color: #6b89a8; margin-top: 4px; font-weight: 500; }
+
+.nav-center {
+  position: absolute;
+<<<<<<< HEAD
+  left: 45%;
+=======
+  left: 50%;
+>>>>>>> 31fa2bca9ff3912125822cec14136e2a529aed70
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  gap: 16px;
+  white-space: nowrap;
+}
+
+.nav-btn {
+  --background: #f2f7ff; /* reposo */
+  --background-hover: #ecf4ff;
+  --background-activated: #e6f0ff;
+  --color: #0b2b4a; /* azul texto/icono */
+  --border-radius: 12px;
+  --box-shadow: none;
+  --padding-start: 16px;
+  --padding-end: 16px;
+  --ripple-color: rgba(31, 111, 235, 0.2);
+  height: 40px;
+  font-weight: 600; /* semibold como en la maqueta */
+  font-size: 14px;
+  letter-spacing: 0.01em;
+  border: 1px solid #e6eef7;
+  transition: background-color .18s ease, color .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+
+/* Asegura tamaño/peso dentro del shadow DOM del ion-button */
+.nav-btn::part(native) {
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: none;
+  color: #0b2b4a;
+  background: #f2f7ff;        /* fuerza claro (evita modo oscuro) */
+  border-radius: 12px;
+  border: 1px solid #e6eef7;
+}
+
+.nav-btn ion-icon {
+<<<<<<< HEAD
+  margin-right: 4px;
+=======
+  margin-right: 8px;
+>>>>>>> 31fa2bca9ff3912125822cec14136e2a529aed70
+  font-size: 17px;
+  color: #0b2b4a; /* color legible siempre */
+  --ionicon-stroke-width: 28px; /* líneas un poco más delgadas */
+}
+
+.nav-btn span { color: #0b2b4a; }
+.nav-btn .caret { margin-left: 6px; margin-right: 0; opacity: .7; font-size: 16px; }
+
+.nav-btn:hover::part(native),
+.nav-btn:focus-visible::part(native) { background: #ecf4ff; }
+
+.nav-btn.active {
+  /* estado activo al estilo de la maqueta */
+  --color: #0b2b4a;
+}
+.nav-btn.active::part(native) {
+  background: #bfe6fb;
+  border-color: transparent;
+  box-shadow: 0 8px 18px rgba(31,111,235,0.12);
+  color: #0b2b4a;
+}
+
+.nav-btn:active { transform: translateY(0); }
+
+.right { gap: 8px; align-items: center; }
+.icon-btn { position: relative; --color:#123055; }
+.icon-btn ion-icon { font-size: 20px; color:#0b2b4a; }
+.badge { position:absolute; top:1px; right:2px; background:#ff5858; color:#fff; font-size:10px; line-height: 14px; height:14px; min-width:14px; padding:0 4px; border-radius: 10px; box-shadow:0 2px 6px rgba(0,0,0,0.15); }
+.user { display:flex; align-items:center; gap:8px; padding:0 8px; }
+.user ion-icon { font-size:20px; color:#0b2b4a; }
+.user .name { font-weight:700; color:#0b2b4a; line-height:1; }
+.user .org { font-size:12px; color:#6b89a8; line-height:1; margin-top:2px; }
+.logout-btn { --color:#0b2b4a; --border-radius:12px; }
+.logout-btn::part(native) {
+  background: #eef5ff;
+  border: 1px solid #e6eef7;
+  color: #0b2b4a;
+}
+.logout-btn ion-icon { margin-right:6px; }
+
+/* Popover de Reportes */
+.reports-pop::part(content) {
+  --width: 220px;
+  --background: #ffffff;
+  --box-shadow: 0 8px 30px rgba(13, 38, 76, 0.18);
+  border: 1px solid #e6eef7;
+  border-radius: 12px;
+}
+.reports-pop ion-item {
+  --background: transparent;
+  --color: #0b2b4a;
+  border-radius: 10px;
+}
+.reports-pop ion-item:hover::part(native) {
+  background: #f2f7ff;
+}
+.reports-pop ion-icon {
+  color: #0b2b4a;
+}
+<<<<<<< HEAD
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+=======
+>>>>>>> 31fa2bca9ff3912125822cec14136e2a529aed70

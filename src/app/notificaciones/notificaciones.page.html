@@ -1,0 +1,24 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-button slot="start" fill="clear" (click)="goToInicio()">
+      <!-- Logo MediConnect -->
+      <div class="logo">
+        <ion-icon name="pulse-outline"></ion-icon>
+      </div>
+      <div class="brand-text">
+        <div class="title">MediConnect</div>
+        <div class="subtitle">Sistema de Fichas Médicas</div>
+      </div>
+    </ion-button>
+    <ion-title>Notificaciones</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <ion-list>
+    <ion-item *ngFor="let n of notifications">
+      <ion-label>{{ n }}</ion-label>
+    </ion-item>
+  </ion-list>
+</ion-content>
+

@@ -1,0 +1,178 @@
+<ion-header [translucent]="true">
+  <app-header-nav [showBack]="true" backHref="/tabs/pacientes"></app-header-nav>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-card class="patient-card" mode="ios">
+    <ion-item lines="none">
+      <ion-avatar slot="start">
+        <img alt="avatar" src="https://ionicframework.com/docs/img/demos/avatar.svg" />
+      </ion-avatar>
+      <ion-label>
+        <h2 class="name">María García López</h2>
+        <ion-grid class="meta">
+          <ion-row>
+            <ion-col size="12" size-md="6">
+              <p>RUT: 12.345.678-9</p>
+              <p>Edad: 45 años</p>
+              <p>Tipo de sangre: O+</p>
+            </ion-col>
+            <ion-col size="12" size-md="6">
+              <p>Teléfono: +56 9 8765 4321</p>
+              <p>Email: maria.garcia@email.com</p>
+              <p>Última actualización: 2024-01-15</p>
+            </ion-col>
+          </ion-row>
+          <ion-row>
+            <ion-col>
+              <ion-chip color="primary" outline>Diabetes Tipo 2</ion-chip>
+              <ion-chip color="medium" outline>Hipertensión</ion-chip>
+            </ion-col>
+          </ion-row>
+        </ion-grid>
+      </ion-label>
+    </ion-item>
+  </ion-card>
+
+  <ion-segment [(ngModel)]="segment" value="resumen" mode="ios">
+    <ion-segment-button value="resumen">Resumen</ion-segment-button>
+    <ion-segment-button value="consultas">Consultas</ion-segment-button>
+    <ion-segment-button value="examenes">Exámenes</ion-segment-button>
+    <ion-segment-button value="medicamentos">Medicamentos</ion-segment-button>
+    <ion-segment-button value="procedimientos">Procedimientos</ion-segment-button>
+    <ion-segment-button value="alergias">Alergias</ion-segment-button>
+    <ion-segment-button value="operaciones">Operaciones</ion-segment-button>
+    <ion-segment-button value="habitos">Hábitos</ion-segment-button>
+  </ion-segment>
+
+  <div [hidden]="segment !== 'resumen'">
+    <ion-grid>
+      <ion-row>
+        <ion-col size="12" size-md="6">
+          <ion-card>
+            <ion-item lines="none">
+              <ion-icon name="warning-outline" slot="start" color="warning"></ion-icon>
+              <ion-label><h3>Alergias</h3></ion-label>
+            </ion-item>
+            <ion-card-content>
+              <ion-chip color="danger" outline>Penicilina</ion-chip>
+              <ion-chip color="danger" outline>Mariscos</ion-chip>
+            </ion-card-content>
+          </ion-card>
+        </ion-col>
+        <ion-col size="12" size-md="6">
+          <ion-card>
+            <ion-item lines="none">
+              <ion-icon name="medkit-outline" slot="start" color="primary"></ion-icon>
+              <ion-label><h3>Medicamentos Activos</h3></ion-label>
+            </ion-item>
+            <ion-card-content>
+              <ion-list lines="none">
+                <ion-item>
+                  <ion-label>
+                    <strong>Metformina 850mg</strong>
+                    <p>2 veces al día</p>
+                  </ion-label>
+                </ion-item>
+                <ion-item>
+                  <ion-label>
+                    <strong>Enalapril 10mg</strong>
+                    <p>1 vez al día</p>
+                  </ion-label>
+                </ion-item>
+              </ion-list>
+            </ion-card-content>
+          </ion-card>
+        </ion-col>
+      </ion-row>
+
+      <ion-row>
+        <ion-col size="12" size-md="6">
+          <ion-card>
+            <ion-item lines="none">
+              <ion-icon name="pulse-outline" slot="start" color="success"></ion-icon>
+              <ion-label><h3>Última Consulta</h3></ion-label>
+            </ion-item>
+            <ion-card-content>
+              <h4>Control diabetes - ajuste medicación</h4>
+              <ion-note>2024-01-15 - Hospital Central</ion-note>
+              <p>Paciente presenta niveles de glucosa estables. Se ajusta dosis de metformina.</p>
+            </ion-card-content>
+          </ion-card>
+        </ion-col>
+        <ion-col size="12" size-md="6">
+          <ion-card>
+            <ion-item lines="none">
+              <ion-icon name="fitness-outline" slot="start" color="tertiary"></ion-icon>
+              <ion-label><h3>Hábitos</h3></ion-label>
+            </ion-item>
+            <ion-card-content>
+              <p><strong>Ejercicio:</strong> Camina 30 minutos diarios</p>
+              <p><strong>Alimentación:</strong> Dieta baja en carbohidratos</p>
+              <p><strong>Tabaco:</strong> No fumador</p>
+            </ion-card-content>
+          </ion-card>
+        </ion-col>
+      </ion-row>
+    </ion-grid>
+  </div>
+
+  <!-- Secciones placeholder para los otros segmentos -->
+  <div [hidden]="segment !== 'consultas'">
+    <ion-list inset>
+      <ion-item>
+        <ion-label>
+          <strong>15 Ene 2024</strong>
+          <p>Control general</p>
+        </ion-label>
+      </ion-item>
+    </ion-list>
+  </div>
+  <div [hidden]="segment !== 'examenes'">
+    <ion-list inset>
+      <ion-item>
+        <ion-label>Perfil lipídico</ion-label>
+        <ion-note slot="end">Normal</ion-note>
+      </ion-item>
+    </ion-list>
+  </div>
+  <div [hidden]="segment !== 'medicamentos'">
+    <ion-list inset>
+      <ion-item>
+        <ion-label>Metformina 850mg</ion-label>
+        <ion-badge color="success" slot="end">Activo</ion-badge>
+      </ion-item>
+    </ion-list>
+  </div>
+  <div [hidden]="segment !== 'procedimientos'">
+    <ion-list inset>
+      <ion-item>
+        <ion-label>Electrocardiograma</ion-label>
+        <ion-note slot="end">2023-12-10</ion-note>
+      </ion-item>
+    </ion-list>
+  </div>
+  <div [hidden]="segment !== 'alergias'">
+    <ion-list inset>
+      <ion-item>
+        <ion-label>Penicilina</ion-label>
+        <ion-badge color="danger" slot="end">Alta</ion-badge>
+      </ion-item>
+    </ion-list>
+  </div>
+  <div [hidden]="segment !== 'operaciones'">
+    <ion-list inset>
+      <ion-item>
+        <ion-label>Apendicectomía</ion-label>
+        <ion-note slot="end">2018</ion-note>
+      </ion-item>
+    </ion-list>
+  </div>
+  <div [hidden]="segment !== 'habitos'">
+    <ion-list inset>
+      <ion-item>
+        <ion-label>No fumador, ejercicio moderado</ion-label>
+      </ion-item>
+    </ion-list>
+  </div>
+</ion-content>

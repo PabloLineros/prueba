@@ -1,0 +1,33 @@
+.patient-card {
+  margin: 16px;
+}
+
+.patient-card .name {
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.patient-card .meta p {
+  margin: 0;
+}
+
+ion-segment {
+  margin: 0 12px 12px;
+}
+
+ion-card h3 {
+  margin: 0;
+}
+
+ion-card h4 {
+  margin: 0 0 6px;
+}
+
+.topbar {
+  --background: #f8fbff;
+  --color: #0b2149;
+}
+.nav-center { position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); display:flex; gap:8px; }
+.nav-btn { --background:#eef5ff; --color:#577195; --border-radius:16px; height:28px; --box-shadow:none; }
+.nav-btn ion-icon{ margin-right:6px; font-size:16px; }
+.nav-btn.active{ --background: var(--ion-color-primary); --color:#fff; }

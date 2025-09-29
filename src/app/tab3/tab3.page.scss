@@ -1,0 +1,17 @@
+ion-card {
+  margin: 16px;
+}
+
+ion-button[color="danger"] {
+  margin-top: 12px;
+}
+
+.topbar {
+  --background: #f8fbff;
+  --color: #0b2149;
+}
+.nav-center { position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); display:flex; gap:8px; }
+.nav-btn { --background:#eef5ff; --color:#577195; --border-radius:16px; height:28px; --box-shadow:none; }
+// icon spacing
+.nav-btn ion-icon{ margin-right:6px; font-size:16px; }
+.nav-btn.active{ --background: var(--ion-color-primary); --color:#fff; }

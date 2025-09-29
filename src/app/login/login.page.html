@@ -1,0 +1,86 @@
+<ion-content class="login">
+  <div class="hero">
+    <div class="logo">
+      <ion-icon name="pulse-outline"></ion-icon>
+    </div>
+    <h1>Sistema de Fichas Médicas <span>Centralizado</span></h1>
+    <p>
+      Conectamos hospitales para brindar una atención médica más eficiente y completa,
+      con acceso en tiempo real a la información de los pacientes.
+    </p>
+<<<<<<< HEAD
+    <ion-button color="primary" size="default" class="cta" routerLink="#form">Comenzar Ahora</ion-button>
+  </div>
+
+  <div class="tabs">
+    <ion-segment [(ngModel)]="segment">
+=======
+    <ion-button color="primary" size="default" class="cta" routerLink="/register">Comenzar Ahora</ion-button>
+  </div>
+
+  <div class="tabs">
+    <ion-segment value="login">
+>>>>>>> 31fa2bca9ff3912125822cec14136e2a529aed70
+      <ion-segment-button value="login">Iniciar Sesión</ion-segment-button>
+      <ion-segment-button value="about">Quiénes Somos</ion-segment-button>
+    </ion-segment>
+  </div>
+
+<<<<<<< HEAD
+  <!-- Login Form -->
+  <ion-card *ngIf="segment === 'login'" id="form" class="panel">
+=======
+  <ion-card id="form" class="panel">
+>>>>>>> 31fa2bca9ff3912125822cec14136e2a529aed70
+    <ion-card-content>
+      <h2>Acceso al Sistema</h2>
+      <p class="subtitle">Ingresa tus credenciales para acceder al sistema</p>
+
+      <ion-list lines="none">
+        <ion-item>
+<<<<<<< HEAD
+          <ion-label position="stacked">Hospital</ion-label>
+          <ion-input placeholder="Nombre del hospital" [(ngModel)]="hospital"></ion-input>
+        </ion-item>
+        <ion-item>
+=======
+>>>>>>> 31fa2bca9ff3912125822cec14136e2a529aed70
+          <ion-label position="stacked">Email</ion-label>
+          <ion-input type="email" placeholder="doctor@hospital.com" [(ngModel)]="email"></ion-input>
+        </ion-item>
+        <ion-item>
+          <ion-label position="stacked">Contraseña</ion-label>
+          <ion-input type="password" placeholder="••••••••" [(ngModel)]="password"></ion-input>
+        </ion-item>
+      </ion-list>
+
+<<<<<<< HEAD
+      <ion-button expand="block" color="primary" (click)="submit()">Iniciar Sesión</ion-button>
+    </ion-card-content>
+  </ion-card>
+
+  <!-- Quiénes Somos -->
+<ion-card id="about" class="panel">
+  <ion-card-content>
+    <h2>Quiénes Somos</h2>
+    <p class="subtitle">Conoce más sobre nuestra misión y pacientes felices</p>
+
+    <ion-button expand="block" color="primary" routerLink="/about/gallery">Galería de Pacientes Felices</ion-button>
+    <ion-button expand="block" color="secondary" routerLink="/about/about-us">Sobre Nosotros</ion-button>
+    <ion-button expand="block" color="tertiary" routerLink="/about/contacts">Contactos</ion-button>
+  </ion-card-content>
+</ion-card>
+=======
+      <ion-note color="danger" *ngIf="errorMessage" class="error-message">{{ errorMessage }}</ion-note>
+
+      <ion-button expand="block" color="primary" [disabled]="loading" (click)="submit()">
+        <ng-container *ngIf="!loading; else loadingTpl">Iniciar Sesión</ng-container>
+      </ion-button>
+
+      <ng-template #loadingTpl>
+        <ion-spinner name="crescent"></ion-spinner>
+      </ng-template>
+    </ion-card-content>
+  </ion-card>
+</ion-content>
+>>>>>>> 31fa2bca9ff3912125822cec14136e2a529aed70
